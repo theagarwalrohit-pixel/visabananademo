@@ -1,0 +1,32 @@
+Array
+(
+    [total_price] => 2
+    [travellers] => 1
+    [mobileNumber] => user-mobile-number
+)
+Array
+(
+    [total_price] => 1200
+    [travellers] => 1
+)
+Received data: Array
+(
+    [total_price] => 1200
+    [travellers] => 1
+)
+
+Session mobileNumber: 8806938127
+Received data: Array
+(
+    [total_price] => 1200
+    [travellers] => 1
+)
+
+Session mobileNumber: 8806938127
+Received data: Array
+(
+    [total_price] => 1200
+    [travellers] => 1
+)
+
+Session mobileNumber: 8806938127

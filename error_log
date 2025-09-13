@@ -1,0 +1,39 @@
+[24-Oct-2024 15:51:37 UTC] Fetching details for Mobile Number: 
+[24-Oct-2024 15:51:37 UTC] Fetching details for Mobile Number: 
+[24-Oct-2024 15:51:37 UTC] Fetching details for Mobile Number: 
+[24-Oct-2024 15:51:37 UTC] Fetching details for Mobile Number: 
+[24-Oct-2024 15:51:37 UTC] Fetching details for Mobile Number: 
+[24-Oct-2024 15:51:37 UTC] Fetching details for Mobile Number: 
+[24-Oct-2024 15:51:37 UTC] Fetching details for Mobile Number: 
+[24-Oct-2024 15:51:37 UTC] Fetching details for Mobile Number: 
+[24-Oct-2024 15:52:23 UTC] Fetching details for Mobile Number: 
+[24-Oct-2024 16:01:43 UTC] Fetching details for Mobile Number: 
+[24-Oct-2024 16:08:02 UTC] Fetching details for Mobile Number: 
+[24-Oct-2024 16:08:48 UTC] Fetching details for Mobile Number: 
+[26-Oct-2024 14:40:44 UTC] PHP Fatal error:  Cannot use isset() on the result of an expression (you can use "null !== expression" instead) in /home1/visabtgp/public_html/administrator/application/views/user/includes/footer.php on line 62
+[27-Oct-2024 09:50:00 UTC] PHP Fatal error:  Cannot redeclare Mdl_home::updateEmail() in /home1/visabtgp/public_html/administrator/application/models/Mdl_home.php on line 96
+[27-Oct-2024 09:50:03 UTC] PHP Fatal error:  Cannot redeclare Mdl_home::updateEmail() in /home1/visabtgp/public_html/administrator/application/models/Mdl_home.php on line 96
+[27-Oct-2024 09:51:23 UTC] PHP Fatal error:  Cannot redeclare Mdl_home::updateEmail() in /home1/visabtgp/public_html/administrator/application/models/Mdl_home.php on line 96
+[27-Oct-2024 09:54:11 UTC] PHP Fatal error:  Cannot redeclare Mdl_home::updateEmail() in /home1/visabtgp/public_html/administrator/application/models/Mdl_home.php on line 96
+[27-Oct-2024 09:54:15 UTC] PHP Fatal error:  Cannot redeclare Mdl_home::updateEmail() in /home1/visabtgp/public_html/administrator/application/models/Mdl_home.php on line 96
+[27-Oct-2024 09:55:11 UTC] PHP Fatal error:  Cannot redeclare Mdl_home::updateEmail() in /home1/visabtgp/public_html/administrator/application/models/Mdl_home.php on line 96
+[27-Oct-2024 09:56:46 UTC] PHP Fatal error:  Cannot redeclare Mdl_home::updateEmail() in /home1/visabtgp/public_html/administrator/application/models/Mdl_home.php on line 96
+[28-Oct-2024 16:43:32 UTC] PHP Fatal error:  Cannot redeclare addWorkingHours() (previously declared in /home1/visabtgp/public_html/administrator/application/helpers/common_helper.php:201) in /home1/visabtgp/public_html/administrator/application/views/user/destination-detail.php on line 256
+[31-Oct-2024 07:58:10 UTC] PHP Fatal error:  Cannot redeclare Visa_model::check_existing_application() in /home1/visabtgp/public_html/administrator/application/models/Visa_model.php on line 34
+[01-Nov-2024 07:42:35 UTC] PHP Fatal error:  Cannot redeclare Visa_application::review_info() in /home1/visabtgp/public_html/administrator/application/controllers/Visa_application.php on line 574
+[01-Nov-2024 07:45:08 UTC] PHP Fatal error:  Cannot redeclare Visa_application::review_info() in /home1/visabtgp/public_html/administrator/application/controllers/Visa_application.php on line 574
+[01-Nov-2024 07:46:21 UTC] PHP Fatal error:  Cannot redeclare Visa_application::review_info() in /home1/visabtgp/public_html/administrator/application/controllers/Visa_application.php on line 574
+[01-Nov-2024 07:49:29 UTC] PHP Fatal error:  Cannot redeclare Visa_application::review_info() in /home1/visabtgp/public_html/administrator/application/controllers/Visa_application.php on line 574
+[01-Nov-2024 07:49:32 UTC] PHP Fatal error:  Cannot redeclare Visa_application::review_info() in /home1/visabtgp/public_html/administrator/application/controllers/Visa_application.php on line 574
+[01-Nov-2024 17:11:59 UTC] PHP Fatal error:  Cannot redeclare Visa_application::add_edit_co_personal_details() in /home1/visabtgp/public_html/administrator/application/controllers/Visa_application.php on line 661
+[01-Nov-2024 17:12:42 UTC] PHP Fatal error:  Cannot redeclare Visa_application::add_edit_co_personal_details() in /home1/visabtgp/public_html/administrator/application/controllers/Visa_application.php on line 662
+[01-Nov-2024 17:14:49 UTC] PHP Fatal error:  Cannot redeclare Visa_application::add_edit_co_personal_details() in /home1/visabtgp/public_html/administrator/application/controllers/Visa_application.php on line 663
+[01-Nov-2024 17:18:13 UTC] PHP Fatal error:  Cannot redeclare Visa_application::add_edit_co_personal_details() in /home1/visabtgp/public_html/administrator/application/controllers/Visa_application.php on line 663
+[01-Nov-2024 17:20:52 UTC] PHP Fatal error:  Cannot redeclare Visa_application::add_edit_co_personal_details() in /home1/visabtgp/public_html/administrator/application/controllers/Visa_application.php on line 663
+[01-Nov-2024 17:22:26 UTC] PHP Fatal error:  Cannot redeclare Visa_application::add_edit_co_personal_details() in /home1/visabtgp/public_html/administrator/application/controllers/Visa_application.php on line 663
+[01-Nov-2024 17:22:31 UTC] PHP Fatal error:  Cannot redeclare Visa_application::add_edit_co_personal_details() in /home1/visabtgp/public_html/administrator/application/controllers/Visa_application.php on line 663
+[04-Nov-2024 16:19:37 UTC] PHP Fatal error:  Cannot redeclare Visa_application::uploadbackpassport() in /home1/visabtgp/public_html/administrator/application/controllers/Visa_application.php on line 471
+[05-Nov-2024 16:11:43 UTC] PHP Fatal error:  Visa_application cannot use Google\Cloud\Vision\V1\ImageAnnotatorClient - it is not a trait in /home1/visabtgp/public_html/administrator/application/controllers/Visa_application.php on line 5
+[09-Nov-2024 12:28:27 UTC] PHP Fatal error:  Cannot redeclare Mdl_home::user_visa_history() in /home1/visabtgp/public_html/administrator/application/models/Mdl_home.php on line 197
+[09-Nov-2024 12:28:37 UTC] PHP Fatal error:  Cannot redeclare Mdl_home::user_visa_history() in /home1/visabtgp/public_html/administrator/application/models/Mdl_home.php on line 197
+[09-Nov-2024 12:29:50 UTC] PHP Fatal error:  Cannot redeclare Mdl_home::user_visa_history() in /home1/visabtgp/public_html/administrator/application/models/Mdl_home.php on line 197

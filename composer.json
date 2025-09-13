@@ -1,0 +1,16 @@
+{
+	"description": "The CodeIgniter framework",
+	"name": "codeigniter/framework",
+	"type": "project",
+	"homepage": "https://codeigniter.com",
+	"license": "MIT",
+	"require": {
+		"php": ">=5.3.7",
+		"google/apiclient": "^2.0",
+		"google/cloud-vision": "^1.7",
+		"razorpay/razorpay": "^2.9"
+	},
+	"require-dev": {
+		"mikey179/vfsstream": "1.6.*"
+	}
+}
